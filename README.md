@@ -172,4 +172,23 @@ nxm-discord-appeals-bot
 ```
 discord.py
 ```
+# APPEAL, QUANDO DIGITAR O COMANDO /APPEAL ABRIRA ESSA GUI
 ![Imagem](https://i.imgur.com/NCJrCZ8.png)
+
+# MENSAGEM QUANDO ENVIADA PARA O CANAL DE APPEAL ( STAFF ) 
+![Imagem](https://i.imgur.com/wIihKiv.png)
+
+# APPEAL QUANDO ENVIADO ( DM DA PESSOA QUE ENVIOU )
+![Imagem](https://i.imgur.com/MfZgdyu.png)
+
+# APPEAL QUANDO ACEITO ( DM DA PESSOA QUE ENVIOU O APPEAL )
+![Imagem](https://i.imgur.com/9vzfZhU.png)
+
+# APPEAL QUANDO A STAFF RECUSA
+![Imagem](https://i.imgur.com/xzbqEWh.png)
+
+# GUI QUANDO RECUSADO ( MOTIVOS PORQUE FOI RECUSADO )
+![Imagem](https://i.imgur.com/i4NJSl5.png)
+
+# APPEAL RECUSADO DM ( DA PESSOA QUE ENVIOU O APPEAL )
+![Imagem](https://i.imgur.com/STcdWpW.png)
