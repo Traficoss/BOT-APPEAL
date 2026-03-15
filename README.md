@@ -4,6 +4,8 @@ Bot de **Discord feito em Python usando discord.py** para gerenciamento de **app
 
 # CODIGO NAO COMPLETO PARA PORTFÓLIO
 
+# VIDEO ABAIXO, CLIQUE PARA ASSISTIR
+
 [![Assistir vídeo](https://img.youtube.com/vi/DISAv2EhSy0/maxresdefault.jpg)](https://www.youtube.com/watch?v=DISAv2EhSy0)
 
 ## 📋 Funções do Bot
