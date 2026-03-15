@@ -2,6 +2,8 @@
 
 Bot de **Discord feito em Python usando discord.py** para gerenciamento de **appeals de punição** no servidor.
 
+# CODIGO NAO COMPLETO PARA PORTFÓLIO
+
 ## 📋 Funções do Bot
 
 * 📩 Sistema de **envio de appeals** via formulário (`/appeal`)
