@@ -172,4 +172,4 @@ nxm-discord-appeals-bot
 ```
 discord.py
 ```
-https://imgur.com/a/y19VS9u
+![APPEAL1](https://imgur.com/a/y19VS9u)
