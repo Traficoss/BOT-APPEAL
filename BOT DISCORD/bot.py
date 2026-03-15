@@ -8,12 +8,6 @@ intents.message_content = True
 
 bot = commands.Bot(command_prefix="!", intents=intents)
 
-# ==============================
-# CONFIGURAÇÕES
-# ==============================
-APPEAL_CHANNEL_ID = 123  # ID CANAL QUE VAI OS APPEALS #
-STAFF_ROLE_ID = 123      # ID CARGO STAFF (SO COM ESSE CARGO TEM PERM DE ACEITAR OU RECUSAR APPEAL) #
-# ==============================
 
 @bot.event
 async def on_ready():
@@ -23,10 +17,7 @@ async def on_ready():
 # ==============================
 # Botões Aceitar / Recusar
 # ==============================
-class AppealButtons(discord.ui.View):
-
-    @discord.ui.button(label="✅ Aceitar", style=discord.ButtonStyle.green)
-    async def aceitar(self, interaction: discord.Interaction, button: discord.ui.Button):
+  async def aceitar(self, interaction: discord.Interaction, button: discord.ui.Button):
         if STAFF_ROLE_ID not in [role.id for role in interaction.user.roles]:
             await interaction.response.send_message("❌ Você não tem permissão.", ephemeral=True)
             return
@@ -212,7 +203,6 @@ class AppealModal(discord.ui.Modal, title="Appeal de punição"):
 # ==============================
 # Comando /appeal
 # ==============================
-@bot.tree.command(name="appeal", description="Enviar appeal de punição")
 async def appeal(interaction: discord.Interaction):
     await interaction.response.send_modal(AppealModal())
 
