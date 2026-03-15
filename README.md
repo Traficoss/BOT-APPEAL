@@ -4,6 +4,8 @@ Bot de **Discord feito em Python usando discord.py** para gerenciamento de **app
 
 # CODIGO NAO COMPLETO PARA PORTFÓLIO
 
+[![Assistir vídeo](https://cdn.discordapp.com/attachments/1482816951465021480/1482823341004947640/unknown_2026.03.15-16.12_clip_1.mp4?ex=69b85a5a&is=69b708da&hm=e1b09b36e3022a0de48fc1c8bbe9cd5e698255f1810955c1c71456c1539cef56&)
+
 ## 📋 Funções do Bot
 
 * 📩 Sistema de **envio de appeals** via formulário (`/appeal`)
